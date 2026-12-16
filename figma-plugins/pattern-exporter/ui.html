@@ -1,0 +1,9 @@
+<script>
+// Recibe los archivos del plugin y los manda al servidor local (server_patrones.py, puerto 8766).
+onmessage = async (e) => {
+  const m = e.data.pluginMessage; if (!m) return;
+  let ok = false;
+  try { const r = await fetch('http://localhost:8766/?path=' + encodeURIComponent(m.path), { method: 'POST', body: m.bytes }); ok = r.ok; } catch (err) {}
+  parent.postMessage({ pluginMessage: { id: m.id, ok } }, '*');
+};
+</script>

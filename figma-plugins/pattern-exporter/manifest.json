@@ -1,0 +1,49 @@
+{
+  "name": "Pattern exporter",
+  "id": "pattern-exporter-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ],
+    "devAllowedDomains": [
+      "http://localhost:8766"
+    ]
+  },
+  "menu": [
+    {
+      "name": "1. Probar con 3 cards (solo lee)",
+      "command": "prueba"
+    },
+    {
+      "name": "2. Exportar TODOS los patrones (solo lee)",
+      "command": "todo"
+    },
+    {
+      "name": "2b. Reintentar las 23 que fallaron (solo lee)",
+      "command": "reintentar"
+    },
+    {
+      "name": "3. Exportar imágenes originales en alta (solo lee)",
+      "command": "imagenes"
+    },
+    {
+      "name": "4. Exportar colores de marca CMYK / Pantone (solo lee)",
+      "command": "colores"
+    },
+    {
+      "name": "5. Mapa de páginas (rápido, solo lee)",
+      "command": "mapa"
+    },
+    {
+      "name": "6. Cards enteras de la lista ENTERAS (solo lee)",
+      "command": "enteras"
+    }
+  ]
+}
