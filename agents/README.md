@@ -1,5 +1,7 @@
 # The agent team
 
+![How my agent team works](../docs/img/agents.png)
+
 I run my studio work with a team of Claude Code agents. Each one has a single role, its own folder and its own state file. A shared `CLAUDE.md` holds the rules everyone follows.
 
 | Agent | Role |

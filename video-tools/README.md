@@ -1,5 +1,7 @@
 # Video tools
 
+![Video tools: a real run](../docs/img/video.png)
+
 Command-line tools for editing reels on macOS, written in Swift with AVFoundation. Run any of them with `swift <tool>.swift <args>`. The first comment line of each file shows how to use it.
 
 | Tool | What it does |
