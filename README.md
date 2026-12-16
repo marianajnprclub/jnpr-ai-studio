@@ -1,30 +1,19 @@
-![JNPR AI Studio](docs/img/banner.png)
+<a href="https://jnpr-club.com"><img src="docs/img/banner.png" alt="JNPR AI Studio: tools, skills and agents I build with AI, by Mariana Ortega"></a>
 
-# JNPR AI Studio
+I'm Mariana Ortega, a creative director and designer with 10 years in agencies. I use AI to build my own tools: pipelines, plugins, scripts and a team of agents that work on real projects. This is what can be shared.
 
-Tools, skills and workflows I build with AI for creative production, by **Mariana Ortega** ([jnpr-club.com](https://jnpr-club.com)).
+<a href="https://enkuadre.com"><img src="docs/img/t-enkuadre.png" alt="Enkuadre: a live product I built with Claude Code"></a>
 
-I'm a creative director and designer with 10 years in agencies. I started using AI to generate campaign images, and I now use it to build my own tools: pipelines, plugins, scripts and a team of AI agents that work together on real projects. This repository collects the pieces that can be shared.
+<p>
+<a href="agents/"><img src="docs/img/t-agents.png" width="49%" alt="01 Agent team"></a>
+<a href="skills/"><img src="docs/img/t-skills.png" width="49%" alt="02 Image pipeline"></a>
+</p>
+<p>
+<a href="video-tools/"><img src="docs/img/t-video.png" width="49%" alt="03 Video tools"></a>
+<a href="figma-plugins/pattern-exporter/"><img src="docs/img/t-figma.png" width="49%" alt="04 Figma plugin"></a>
+</p>
 
-## Built with AI and live: Enkuadre
-
-[**enkuadre.com**](https://enkuadre.com) is a product I built with Claude Code. Authors upload their manuscript, see what is ready and export a print-ready interior and a publishing kit for Amazon KDP. It has user accounts and a database, and it is live in a free beta with real users. Its code stays private, but you can try it.
-
-[![Enkuadre](docs/img/enkuadre.jpg)](https://enkuadre.com)
-
-## What's inside
-
-| Folder | What it is |
-|---|---|
-| [`agents/`](agents/) | My multi-agent setup with Claude Code: one agent per role, a blind reviewer and a security reviewer before anything ships. |
-| [`skills/`](skills/) | Claude skills that turn a brief into production-ready prompts for a node-based image pipeline in Magnific, with fixed quality rules. |
-| [`figma-plugins/`](figma-plugins/) | A Figma plugin that exports every pattern of a design guide as clean SVG layers plus a JSON map of the layer tree. |
-| [`video-tools/`](video-tools/) | Small command-line tools for reels: on-device transcription with word timings, audio mastering, color grading, wind removal, slow motion, sound effects and more. |
-| [`web-playbook/`](web-playbook/) | The playbook I use to migrate client websites out of Squarespace or build new ones: static, owned by the client on GitHub, with an editing panel. |
-
-![How my agent team works](docs/img/agents.png)
-
-![Video tools: a real run](docs/img/video.png)
+<a href="web-playbook/"><img src="docs/img/t-playbook.png" alt="05 Web playbook"></a>
 
 ## How I work
 
@@ -33,8 +22,6 @@ I'm a creative director and designer with 10 years in agencies. I started using 
 3. **Quality gates.** Every output goes through fixed rules and a review step before it reaches a client.
 4. **Document it.** Every project keeps a state file, so any person or agent can pick it up where it was left.
 
-## Notes
+Most comments and skills are in Spanish, the language my team works in. Client names and client files have been removed.
 
-- Most comments and skills are in Spanish, the language my team works in.
-- Client names and client files have been removed. The tools work on your own material.
-- Video tools are Swift scripts for macOS (AVFoundation and Speech). Run one with `swift <tool>.swift <args>`; the first comment line of each file shows its arguments.
+© 2026 Mariana Ortega · JNPR®. All rights reserved.
