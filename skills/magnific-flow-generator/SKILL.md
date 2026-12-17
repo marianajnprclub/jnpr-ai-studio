@@ -19,7 +19,7 @@ concreto, sin reescribir el resto del prompt ni "mejorar" cosas que ya funcionan
 
 | Columna | Título en el flujo | ¿Cambia? | Quién la genera |
 |---|---|---|---|
-| 🟣 Morada | Dirección fotográfica (variable) | **NUNCA** | Fija — ver `references/direccion_fotografica_fija.md` |
+| 🟣 Morada | Dirección fotográfica (variable) | **NUNCA** | Fija (se queda en privado) |
 | 🟢 Verde | Información específica (variable) | Sí, por imagen/escena | Claude, con este skill |
 | 🔵 Azul | Características de grupo (constantes) | Sí, por proyecto/persona | Claude, con este skill |
 | ✨ Asistente | — | Solo si tiene un error confirmado | Claude corrige lo mínimo necesario |
@@ -194,7 +194,7 @@ Todo el contenido que generes para AZUL y VERDE debe ser:
   montar en un set sin tener que interpretar nada (edad exacta o rango cerrado,
   etnia/rasgos si aplica, colores concretos, materiales concretos, acción concreta).
 - Igual de específico que el ejemplo capturado: compara siempre tu redacción de
-  CARACT_CTXT o CARACT_COMP con el ejemplo de `references/` para calibrar el nivel de
+  CARACT_CTXT o CARACT_COMP con un ejemplo propio para calibrar el nivel de
   detalle esperado.
 
 ## Estructura exacta a reproducir
@@ -281,7 +281,7 @@ CARACT_ATM (ATMÓSFERA):
    categoría modificada de forma aislada — el usuario necesita poder copiar/pegar el
    bloque entero sin tener que combinar fragmentos de mensajes distintos. Además,
    **siempre se ofrece también el prompt del nodo Asistente** (ver
-   `references/asistente_original_y_correcciones.md`): si no tiene errores conocidos,
+   las correcciones guardadas en privado): si no tiene errores conocidos,
    se entrega tal cual; si tiene errores conocidos (texto fijo de sector equivocado,
    variables inexistentes, índices fuera de rango), se entrega la versión corregida
    con el cambio mínimo necesario, explicando qué se cambió y por qué.
@@ -290,6 +290,4 @@ CARACT_ATM (ATMÓSFERA):
 
 ## Referencia
 
-- `references/direccion_fotografica_fija.md` — contenido íntegro y fijo de la columna
-  morada. Consúltalo solo para citar el número de opción recomendado (DIR_PESO /
-  DIR_PLANO / DIR_ANG) que cumple las reglas duras; nunca lo regeneres ni lo edites.
+La columna morada (dirección fotográfica fija) y los ejemplos de calibración son de un proyecto de cliente y se guardan en privado.
